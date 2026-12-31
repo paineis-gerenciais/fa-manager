@@ -26,3 +26,10 @@ Essa licença cobre só a tabela. O restante do código do jogo continua sem lic
 Os nomes de times, jogadores, liga e competições são fictícios. A semelhança com pessoas ou organizações reais é proposital e não indica vínculo, licença nem apoio.
 
 As licenças acima valem só para o arquivo de dados e para a tabela de formações. Nenhuma outra licença é concedida sobre o código do jogo.
+
+## Tabelas da mira do passe (3ª e 4ª descidas)
+
+O motor do jogo leva duas tabelas de quanto o passe vai além da marca da primeira descida, por distância. São contagens agregadas da liga, sem nome nem identificação de atleta.
+
+- **Fonte:** nflverse, `play_by_play`, temporadas regulares de 2023 a 2025 (https://github.com/nflverse/nflverse-data), licença CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- **Adaptação:** passes de 3ª e de 4ª descida agrupados por faixa de jardas e convertidos em quantis. A tabela da 4ª descida está no jogo desde a v0.18.0; a da 3ª, desde a v0.20.0.
